@@ -8,15 +8,6 @@
 .contact-box .button { margin-top: 1.5rem; }
 .resource { display: flex; justify-content: space-between; padding: 1.15rem .4rem; border-bottom: 1px solid var(--line); }
 .faq h2 { margin-bottom: 1.25rem; }
-details { border-bottom: 1px solid var(--line); }
-summary { display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; font-weight: 625; padding-block: 1.25rem; font-size: 1.1rem; line-height: 1.48; list-style: none; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: ""; flex: 0 0 1.1rem; height: 1.1rem; background: linear-gradient(currentColor 0 0) center/100% 2px no-repeat, linear-gradient(currentColor 0 0) center/2px 100% no-repeat; color: var(--accent); }
-details[open] summary::after { background-size: 100% 2px, 0; }
-summary:hover, details[open] summary { color: var(--accent); }
-details[open] { padding-bottom: 1.3rem; }
-details p { max-width: 66ch; line-height: 1.75; }
-details .text-link { margin-top: .4rem; }
 .feedback { display: flex; align-items: start; justify-content: space-between; gap: 1.5rem; padding: clamp(22px,4vw,46px); background: #e4f3e9; border-radius: var(--radius); margin-bottom: var(--space); }
 .feedback .button { align-self: center; flex: none; max-width: 32%; }
 .feedback p { margin-top: .75rem; }

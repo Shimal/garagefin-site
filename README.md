@@ -3,6 +3,7 @@
 GitHub Pages serves these files from the main branch with no build step.
 
 - [Homepage](https://shimal.github.io/garagefin-site/)
+- [What’s new](https://shimal.github.io/garagefin-site/#whats-new)
 - [Privacy policy](https://shimal.github.io/garagefin-site/privacy/)
 - [Support](https://shimal.github.io/garagefin-site/support/)
 - [Request account deletion](https://shimal.github.io/garagefin-site/delete-account/)
