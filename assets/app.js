@@ -67,6 +67,25 @@ selector.closest("label").hidden = false;
 document.querySelector("[data-year]").textContent = new Date().getFullYear();
 applyLanguage(preferredLanguage());
 
+const releaseToggle = document.querySelector(".release-toggle");
+if (releaseToggle) {
+  const topics = Array.from(document.querySelectorAll("#release-topics details"));
+  const allOpen = () => topics.every(topic => topic.open);
+  function updateLabel() {
+    const key = allOpen() ? "newCollapse" : "newExpand";
+    releaseToggle.dataset.i18n = key;
+    releaseToggle.textContent = translations[document.documentElement.lang][key];
+  }
+  releaseToggle.addEventListener("click", () => {
+    const expand = !allOpen();
+    for (const topic of topics) topic.open = expand;
+    updateLabel();
+  });
+  for (const topic of topics) topic.addEventListener("toggle", updateLabel);
+  updateLabel();
+  releaseToggle.hidden = false;
+}
+
 if (feedback) {
   feedback.addEventListener("submit", async event => {
     event.preventDefault();

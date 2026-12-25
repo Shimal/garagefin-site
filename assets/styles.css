@@ -100,24 +100,28 @@ details .text-link { margin-top: .4rem; }
 }
 .release { padding-block: var(--space); border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 2fr 3fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
 .release-label { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem .8rem; color: var(--accent); font-weight: 650; margin-bottom: 1.1rem; }
-.release .lead { margin-block: 1.15rem; }
+.release-tagline { font-size: 1.2rem; font-weight: 650; color: var(--ink); margin-top: 1.25rem; }
+.release .lead { margin-block: .55rem 1.15rem; }
 .release-requires { font-size: .95rem; }
 .release-art { display: block; width: min(100%, 350px); height: auto; margin-top: 2.25rem; }
-.release-list { border-top: 1px solid var(--line); }
+.release-toggle { display: flex; margin-inline-start: auto; background: none; border: 0; padding: 0; font-family: inherit; font-size: .975rem; }
+#release-topics { border-top: 1px solid var(--line); }
 .release-list summary { gap: 1rem; padding-block: 1.15rem; }
 .release-list summary span { flex: 1; }
 .release-list summary .icon { color: var(--accent); width: 1.45rem; height: 1.45rem; }
-.release-list p { padding-inline-start: 2.45rem; padding-inline-end: 1rem; }
-@media (min-width: 901px) and (min-height: 720px) {
+.release-list ul { margin: 0; padding-inline: 3.65rem 1rem; color: var(--muted); }
+.release-list li + li { margin-top: .4rem; }
+.release-list li::marker { color: var(--accent); }
+@media (min-width: 901px) and (min-height: 840px) {
   .release-intro { position: sticky; top: 2rem; }
 }
 @media (max-width: 900px) {
-  .release { grid-template-columns: 1fr; }
+  .release { grid-template-columns: 1fr; gap: .75rem; }
   .release-art { display: none; }
 }
 @media (max-width: 520px) {
   .release-list summary { gap: .75rem; font-size: 1.05rem; }
-  .release-list p { padding-inline: 0; }
+  .release-list ul { padding-inline: 1.25rem 0; }
 }
 .split .text-link { margin-top: .65rem; }
 .cta { background: var(--dark); color: white; border-radius: var(--radius); justify-content: space-between; gap: 2rem; padding: clamp(24px, 5vw, 56px); margin-bottom: var(--space); }
