@@ -1,15 +1,110 @@
-<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="GarageFin privacy policy."><meta name="theme-color" content="#071b18"><title>Privacy Policy — GarageFin</title><link rel="icon" href="../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/styles.css"><script src="../assets/app.js" defer></script></head>
-<body data-page="privacy"><a class="skip" href="#main" data-i18n="skip">Skip to content</a><header class="site-header"><a class="brand" href="../"><img src="../assets/mark.svg" alt="" width="38" height="38"><span>GarageFin</span></a><nav><a href="../" data-i18n="navHome">Home</a><a href="../support/" data-i18n="navSupport">Support</a><a href="./" aria-current="page" data-i18n="navPrivacy">Privacy</a></nav><label class="language"><span class="sr-only" data-i18n="language">Language</span><select data-language aria-label="Language"></select></label></header>
-<main id="main" class="policy"><section class="page-hero wrap"><p class="eyebrow" data-i18n="privacyEyebrow">Privacy at GarageFin</p><h1 data-i18n="privacyTitle">Privacy Policy</h1><p class="lead" data-i18n="privacyIntro">This policy explains what information GarageFin handles, why it is used, and the choices available to you.</p><p class="updated" data-i18n="updated">Last updated: October 22, 2026</p></section>
-<div class="policy-layout wrap"><aside><nav aria-label="Policy sections"><a href="#collect" data-i18n="pNav1">Information we handle</a><a href="#use" data-i18n="pNav2">How it is used</a><a href="#store" data-i18n="pNav3">Storage and sharing</a><a href="#choices" data-i18n="pNav4">Your choices</a><a href="#contact" data-i18n="contact">Contact</a></nav></aside><article>
-<section id="collect"><h2 data-i18n="p1Title">Information we handle</h2><p data-i18n="p1Body">GarageFin handles information you choose to enter, such as vehicle details, financial records, partner and buyer information, debts, notes, photos, and receipts. Profile and business contact details you add may appear on invoices you generate. The app receives only photos and receipts you explicitly select using Apple’s photo picker.</p></section>
-<section id="use"><h2 data-i18n="p2Title">How information is used</h2><p data-i18n="p2Body">Your information is used only to provide GarageFin features, including vehicle tracking, financial calculations, records, reports, invoices, backups, and synchronization between your own devices. It is not used to create advertising profiles or market products to you.</p></section>
-<section><h2 data-i18n="p3Title">Tracking and analytics</h2><p data-i18n="p3Body">GarageFin does not include advertising, behavioral analytics, or cross-app tracking in the current version. It does not include a third-party crash-reporting SDK. You may optionally share Apple crash analytics through your device settings.</p></section>
-<section id="store"><h2 data-i18n="p4Title">Storage, synchronization, and sharing</h2><p data-i18n="p4Body">Records are stored on your device. When you enable private iCloud synchronization, information is also stored through Apple’s CloudKit service under your Apple Account. GarageFin does not sell, rent, or share your records with advertisers. Information is sent to NHTSA only when you request VIN decoding, and to a destination you select when you export, share, print, or back up information.</p></section>
-<section><h2 data-i18n="p5Title">Security</h2><p data-i18n="p5Body">GarageFin relies on iOS, your device passcode or biometric protection when enabled, encrypted network connections, and Apple’s CloudKit security features to help protect information. No method of electronic storage or transmission can be guaranteed to be completely secure.</p></section>
-<section id="choices"><h2 data-i18n="p6Title">Your choices and deletion</h2><p data-i18n="p6Body">You control the information you add. You can edit or delete records in the app, disable iCloud synchronization, export a backup, or delete GarageFin data from iCloud through your Apple Account settings. Uninstalling the app removes local app data, but may not remove data already stored in iCloud or backups.</p></section>
-<section><h2 data-i18n="p7Title">Children’s privacy</h2><p data-i18n="p7Body">GarageFin is a business recordkeeping tool and is not directed to children. We do not knowingly collect personal information from children.</p></section>
-<section><h2 data-i18n="p8Title">Changes to this policy</h2><p data-i18n="p8Body">We may update this policy when GarageFin’s features or legal requirements change. The revised policy will be posted on this page with a new updated date.</p></section>
-<section id="contact"><h2 data-i18n="p9Title">Contact us</h2><p data-i18n="p9Body">For privacy questions, feedback, or deletion-related help, contact us at</p><a class="email-link" href="mailto:mygaragefin@gmail.com">mygaragefin@gmail.com</a></section>
-</article></div></main>
-<footer><div class="wrap"><div class="brand"><img src="../assets/mark.svg" alt="" width="32" height="32"><span>GarageFin</span></div><p>© <span data-year></span> GarageFin</p><div><a href="../support/" data-i18n="navSupport">Support</a><a href="./" data-i18n="navPrivacy">Privacy</a><a href="mailto:mygaragefin@gmail.com" data-i18n="contact">Contact</a></div></div></footer></body></html>
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — GarageFin</title>
+  <meta name="description" content="How GarageFin handles your records, optional Supabase sync, sign-in, retention and account deletion.">
+  <meta name="theme-color" content="#f8faf7">
+  <link rel="canonical" href="https://shimal.github.io/garagefin-site/privacy/">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/copy.js" defer></script>
+  <script src="../assets/app.js" defer></script>
+</head>
+<body data-page="privacy">
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap site-header">
+      <a class="brand" href="../" dir="ltr"><img src="../assets/mark.svg" alt="" width="38" height="38">GarageFin</a>
+      <nav aria-label="GarageFin">
+        <a href="../" data-i18n="navHome">Home</a>
+        <a href="../support/" data-i18n="navSupport">Support</a>
+        <a href="../privacy/" aria-current="page" data-i18n="navPrivacy">Privacy</a>
+      </nav>
+      <label class="language" hidden><svg class="icon globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span class="sr-only" data-i18n="language">Language</span><select data-language></select></label>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-heading">
+      <div class="wrap">
+        <p class="kicker" data-i18n="privacyEyebrow">Privacy at GarageFin</p>
+        <h1 data-i18n="privacyTitle">Privacy Policy</h1>
+        <p class="lead" data-i18n="privacyIntro">This policy explains what information GarageFin handles, why it is used, and the choices available to you.</p>
+        <time datetime="2026-12-25" data-i18n="updated">Updated December 25, 2026</time>
+      </div>
+    </div>
+    <div class="wrap policy">
+      <aside>
+        <p class="kicker" id="contents-title" data-i18n="onPage">On this page</p>
+        <nav aria-labelledby="contents-title">
+          <a href="#collect" data-i18n="pNav1">Information we handle</a>
+          <a href="#use" data-i18n="pNav2">How it is used</a>
+          <a href="#store" data-i18n="pNav3">Storage and providers</a>
+          <a href="#choices" data-i18n="pNav4">Retention and deletion</a>
+          <a href="#contact" data-i18n="contact">Contact</a>
+        </nav>
+        <a class="text-link" href="../delete-account/"><span data-i18n="deleteLink">Delete account</span><svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </aside>
+      <article>
+        <section id="collect">
+          <h2 data-i18n="p1Title">Information we handle</h2>
+          <p data-i18n="p1Body">You choose what to record, including vehicles, VINs, costs, payments, debts, partner and buyer details, notes and invoices. GarageFin handles the photos and receipts you select or capture with the camera. Business contact details can appear on invoices.</p>
+          <h3 data-i18n="accountTitle">Accounts and sign-in</h3>
+          <p data-i18n="accountBody">You can use the offline garage without an account. If you register, Supabase Auth processes your email, account ID, sign-in credentials and session data. Sign in with Apple can provide an identifier, a name and an email or relay address.</p>
+        </section>
+        <section id="use">
+          <h2 data-i18n="p2Title">How information is used</h2>
+          <p data-i18n="p2Body">Your information is used only to provide GarageFin features, including vehicle tracking, financial calculations, records, reports, invoices, backups, and synchronization between your own devices. It is not used to create advertising profiles or market products to you.</p>
+          <h3 data-i18n="p3Title">Tracking and analytics</h3>
+          <p data-i18n="p3Body">GarageFin does not sell personal data or use ads, behavioral analytics or cross-app tracking. Your device may share diagnostics with its platform provider according to your settings.</p>
+        </section>
+        <section id="store">
+          <h2 data-i18n="p4Title">Storage and cloud sync</h2>
+          <p data-i18n="p4Body">The offline garage is separate from your account garage. With sync enabled, Supabase stores account records in its database and files in Storage. This includes sessions, vehicles, photos, receipts, transactions, finances, ownership and workspace settings. The production project is hosted in London, UK.</p>
+          <h3 data-i18n="providersTitle">Other services and sharing</h3>
+          <p data-i18n="providersBody">Apple processes Apple sign-in. Google’s Gmail delivers account deletion codes. When you export, print or share records, the destination you choose receives them. In older versions that offer VIN lookup through NHTSA, requesting a lookup sends the VIN to that service.</p>
+          <h3 data-i18n="supportDataTitle">This website and support</h3>
+          <p data-i18n="supportDataBody">GitHub Pages hosts this site and may log IP addresses for security. Your browser remembers your language preference. When you send a support request, we use your email, message and any attachments to investigate and reply. The feedback form prepares a draft or opens your device’s share sheet.</p>
+          <h3 data-i18n="p5Title">Security</h3>
+          <p data-i18n="p5Body">GarageFin uses encrypted connections and account-based access controls for cloud records. Services may log IP addresses, timestamps and sign-in events for security and troubleshooting. Protect your device and any backups you export.</p>
+          <h3 data-i18n="legacyTitle">Earlier iCloud versions</h3>
+          <p data-i18n="legacyBody">Older iOS versions of GarageFin may use Apple CloudKit with your Apple Account. Those records are separate from Supabase. Export a backup before switching versions. Manage any remaining iCloud copies in your Apple Account settings.</p>
+        </section>
+        <section id="choices">
+          <h2 data-i18n="p6Title">Retention and deletion</h2>
+          <p data-i18n="p6Body">Account data remains until you delete it or close the account. Deletion removes the account, synced records and media from active systems. Residual database backups and security logs may remain until their retention periods expire. Support correspondence is kept as needed to resolve requests and meet legal obligations.</p>
+          <h3 data-i18n="rightsTitle">Your choices</h3>
+          <p data-i18n="rightsBody">You can review, correct or delete records, export a backup, pause sync or revoke camera and photo access in device settings. Pausing sync leaves existing cloud data in place. Contact us to request access, correction or deletion, or to withdraw consent where applicable.</p>
+          <a class="button" href="../delete-account/"><span data-i18n="deleteTitle">Delete your GarageFin account</span><svg class="icon arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </section>
+        <section id="children">
+          <h2 data-i18n="p7Title">Children’s privacy</h2>
+          <p data-i18n="p7Body">GarageFin is a business recordkeeping tool and is not directed to children. We do not knowingly collect personal information from children.</p>
+        </section>
+        <section id="changes">
+          <h2 data-i18n="p8Title">Changes to this policy</h2>
+          <p data-i18n="p8Body">We may update this policy when GarageFin’s features or legal requirements change. The revised policy will be posted on this page with a new updated date.</p>
+        </section>
+        <section id="contact">
+          <h2 data-i18n="p9Title">Contact us</h2>
+          <p data-i18n="p9Body">For privacy questions, feedback, or deletion-related help, contact us at</p>
+          <a href="mailto:mygaragefin@gmail.com" class="email" dir="ltr">mygaragefin@gmail.com</a>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a class="brand" href="../" dir="ltr"><img src="../assets/mark.svg" alt="" width="38" height="38">GarageFin</a>
+      <div class="foot-links">
+        <a href="../support/" data-i18n="navSupport">Support</a>
+        <a href="../privacy/" data-i18n="navPrivacy">Privacy</a>
+        <a href="../delete-account/" data-i18n="deleteLink">Delete account</a>
+        <a href="mailto:mygaragefin@gmail.com" data-i18n="contact">Contact</a>
+      </div>
+      <small dir="ltr">© <span data-year>2026</span> GarageFin</small>
+    </div>
+  </footer>
+</body>
+</html>

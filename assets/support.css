@@ -1,22 +1,48 @@
-.localization-report { display: grid; grid-template-columns: .85fr 1.15fr; gap: 64px; padding-block: 100px; }
-.localization-copy h2 { font-size: clamp(2rem, 4.5vw, 3.8rem); line-height: 1.05; letter-spacing: -.045em; margin: 10px 0 24px; }
-.localization-copy p:last-child { color: var(--muted); font-size: 1.08rem; }
-.localization-form { background: #fff; border: 1px solid var(--line); border-radius: 28px; padding: 32px; display: grid; gap: 20px; box-shadow: 0 22px 50px rgba(7, 27, 24, .07); }
-.localization-form label { display: grid; gap: 8px; font-weight: 700; }
-.localization-form input, .localization-form textarea { width: 100%; border: 1px solid #bfd0ca; border-radius: 12px; padding: 12px 14px; background: #fbfdfc; color: var(--ink); font: inherit; line-height: 1.45; resize: vertical; }
-.localization-form input:focus, .localization-form textarea:focus { border-color: #0a8f6b; outline: 3px solid rgba(22, 200, 148, .2); }
-.localization-form input[type="file"] { padding: 10px; }
-.localization-form small { color: var(--muted); font-weight: 500; }
-.localization-form .button { border: 0; font: inherit; cursor: pointer; justify-self: start; }
-.form-status { color: #08795b; font-weight: 650; margin: 0; min-height: 1.6em; }
-.localization-card { background: var(--mint); border-radius: 28px; padding: 44px; display: flex; align-items: center; justify-content: space-between; gap: 40px; margin-block: 90px; }
-.localization-card h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.08; letter-spacing: -.035em; margin: 8px 0 14px; }
-.localization-card p:last-child { color: var(--muted); max-width: 760px; margin-bottom: 0; }
-.localization-card .button { flex: 0 0 auto; }
-.localization-copy h1 { font-size: clamp(2.6rem, 5.5vw, 5rem); line-height: .98; letter-spacing: -.055em; margin: 14px 0 28px; }
-@media (max-width: 800px) {
-  .localization-report { grid-template-columns: 1fr; gap: 32px; padding-block: 70px; }
-  .localization-form { padding: 24px; border-radius: 20px; }
-  .localization-card { display: block; border-radius: 0; width: 100%; padding: 38px 24px; margin-block: 64px; }
-  .localization-card .button { margin-top: 24px; }
+.support-layout, .localization-report, .methods, .scope { display: grid; gap: clamp(28px, 5vw, 64px); }
+.support-layout { grid-template-columns: 1fr 1.7fr; align-items: start; padding-block: clamp(36px, 5vw, 70px); }
+.contact-box, .methods section, .localization-form { padding: clamp(22px, 3.2vw, 42px); border-radius: var(--radius); background: white; border: 1px solid var(--line); }
+.contact-box, .methods .request { background: var(--dark); color: white; border-color: transparent; }
+.contact-box > svg, .methods .request > svg, .contact-box .email, .request .email { color: var(--mint); }
+.contact-box p, .request p { color: #d7e9e1; }
+.contact-box .email, .localization-report .email { margin-block: .85rem 1.15rem; }
+.contact-box .button { margin-top: 1.5rem; }
+.resource { display: flex; justify-content: space-between; padding: 1.15rem .4rem; border-bottom: 1px solid var(--line); }
+.faq h2 { margin-bottom: 1.25rem; }
+details { border-bottom: 1px solid var(--line); }
+summary { display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; font-weight: 625; padding-block: 1.25rem; font-size: 1.1rem; line-height: 1.48; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; flex: 0 0 1.1rem; height: 1.1rem; background: linear-gradient(currentColor 0 0) center/100% 2px no-repeat, linear-gradient(currentColor 0 0) center/2px 100% no-repeat; color: var(--accent); }
+details[open] summary::after { background-size: 100% 2px, 0; }
+summary:hover, details[open] summary { color: var(--accent); }
+details[open] { padding-bottom: 1.3rem; }
+details p { max-width: 66ch; line-height: 1.75; }
+details .text-link { margin-top: .4rem; }
+.feedback { display: flex; align-items: start; justify-content: space-between; gap: 1.5rem; padding: clamp(22px,4vw,46px); background: #e4f3e9; border-radius: var(--radius); margin-bottom: var(--space); }
+.feedback .button { align-self: center; flex: none; max-width: 32%; }
+.feedback p { margin-top: .75rem; }
+.deletion { padding-block: clamp(32px, 4.5vw, 60px) var(--space); }
+.methods, .scope { grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(20px, 3vw, 40px); }
+.methods h2, .scope h2 { margin-bottom: 1rem; }
+.request .button { display: flex; width: fit-content; margin-block: 1.65rem 1rem; }
+.note { font-size: .96rem; border-top: 1px solid var(--line); padding-top: 1.25rem; margin-top: 1.5rem; }
+.request .note { border-color: #ffffff40; }
+.steps ol { list-style: none; padding: 0; margin: 1.5rem 0 0; counter-reset: step; }
+.steps li { display: flex; align-items: flex-start; gap: 1rem; margin-top: 1.14rem; counter-increment: step; }
+.steps li::before { content: counter(step); flex: 0 0 2rem; line-height: 2rem; text-align: center; border-radius: 50%; font-weight: 670; background: #e4f3e9; color: var(--accent); }
+.scope { margin-top: clamp(38px, 5vw, 70px); }
+.scope section { padding-inline: clamp(0px, 2vw, 26px); }
+.scope .text-link { margin-top: .65rem; }
+.localization-report { grid-template-columns: 1fr 1.18fr; padding-block: var(--space); }
+.localization-report h1 { font-size: clamp(2rem, 4.2vw, 3.6rem); }
+.localization-form label { display: block; font-weight: 640; margin-bottom: 1.2rem; }
+.localization-form :is(input, textarea) { display: block; width: 100%; margin-top: .4rem; border-radius: 10px; border: 1px solid #a4bfb1; color: var(--ink); background: var(--paper); padding: .7rem .85rem; font: inherit; font-weight: 400; resize: vertical; }
+.localization-form :is(input, textarea)::placeholder { color: #536e63; }
+.localization-form small { display: block; font-weight: 400; font-size: .925rem; color: var(--muted); margin-block: .55rem; }
+.form-status:not(:empty) { font-weight: 600; margin-top: 1rem; }
+@media (max-width: 900px) {
+  .support-layout, .localization-report, .methods, .scope { grid-template-columns: minmax(0,1fr); }
+  .feedback { display: block; }
+  .feedback .button { max-width: 100%; margin-top: 1.5rem; }
+  .scope { gap: 2rem; }
+  .scope section { padding: 0; }
 }
